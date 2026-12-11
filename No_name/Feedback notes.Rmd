@@ -1,0 +1,56 @@
+---
+title: "Feedback notes"
+author: "LMY"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+# Documentation file
+
+We opened the file and it was blank, however it's great that you managed to get the push and pull into the repository working. The file also knitted fine so we could open it as an HTML. 
+
+It would have been good to maybe do some notes as you went along (could have had one person doing this), even if you were behind on time and things weren't going well, as an audit trail of where you got to and your thought processes. This would have helped to understand where the issues were and how far you got, and would also provide a reference for your reflection. 
+
+**Addendum:** we were asked by Martin to review a newly added file. 
+
+We noted that you thought there was two ZAM IDs. Our understanding was that the second one was actually ZAN rather than it being a duplicate of ZAM. However we could be wrong about this! 
+
+We liked your overview of the process you followed, it contained good detail and helped us to understand your thought processes and time constraints. 
+
+We also liked that you had an analysis plan for how you would go about the analysis if you had had more time to get to that stage, this was very clear and it was good you had given this thought in advance. 
+
+# Cleaning file 
+
+It's really good you had all the libraries in there for us to open. We note that you must have had pen and paper as you had to create the data frame in R, which is definitely more challenging so well done for doing this succesfully. We ran block 1 code and it worked to create a data frame. Creation of block 2, block 3 and block 4 objects also worked well. Adding the belief and mental health issue also worked for all blocks. The code to merge worked well to generate the final dataset. This code was all perfect and we really admired how you did this. Your descriptive analysis was nice and all worked well. 
+
+When reviewing your combined cohort data, we noted that it wasn't fully cleaned (this part of the code didn't appear to work properly). For instance, you tried to change it so the gender column had 'No response' consistently, but instead most of them still said 'NR' with the occasional 'No response'. Your intention of what you were trying to achieve with this part of the code/process was very clear though but may just need some additional review. 
+
+We note that you didn't incorporate the additional data files from the task into the data cleaning document. It would have been good to have this here as this also required cleaning and processing. We think this was picked up in your analysis instead. 
+
+We overall felt your code was very neat and well-labelled. 
+
+
+# Analysis file 
+
+We opened the file and it was blank, however again it knitted fine and it's good that the push and pull worked. 
+
+**Addendum**: we were asked by Martin to review a newly added file. 
+
+As above, it would have been good for the extra data files to go into the data cleaning file rather than directly into the analysis file. 
+
+We were unable to use your data loading code, because we have a different file path to you. It would have been better if you had used the 'here' function to enable us to open this. We corrected this in order to check the rest of your code ran ok. 
+
+You did well on exploring the datasets individually, for instance making tables. It would have been good if you had combined your datasets and cleaned them (e.g. standardising the headings and the content of the tables). However we understand time was really tight, we had the same struggles and also didn't make it onto the analysis properly!! We still are very impressed with how clear your code is and how well it runs overall. Everything also knitted well. 
+
+
+
+
+
+
+
+
+
+
+
+
+
